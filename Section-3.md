@@ -1,5 +1,3 @@
-# Section 3
-
 OOP 
 
     - invented in 1960's to implement large projects in a simple way 
