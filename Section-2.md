@@ -132,20 +132,17 @@ Java Virtual Machine:
 		
 	
 	Three Important Points about JVM:
-		1) JVM Specification: - a document that describes JVM's features and how it should work. Also specifies the
-							   bytcode instruction set.
-							 - Anyone can therefore create their own JVM using the specification
-							 - (there is also a Java Language Specification, JLS, which details language syntax and
-								symantics of the Java language)
+		1) JVM Specification: - a document that describes JVM's features and how it should work. Also specifies 
+                                        the bytcode instruction set.
+				      - Anyone can therefore create their own JVM using the specification
+				      - (there is also a Java Language Specification, JLS, which details language syntax and symantics of the Java language)
 		
 		2) A concrete implementation of the JVM specification (e.g. Oracle's HotSpot JVM and IBM's JVM)
 		
-		3) Runtime instance: an instance of a concrete JVM implementation. Therefore every time a program is 
-							executed, an instance of the entire JVM program is loaded into memory.
-							JVM then loads the java program (e.g. Hello.class) into memory too and executes it.
+		3) Runtime instance: - an instance of a concrete JVM implementation. Therefore every time a program is executed, an instance of the entire JVM program is loaded into memory. JVM then loads the java program (e.g. Hello.class) into memory too and executes it.
 							
-						   - Each java application therefore runs inside a concrete implementation of the JVM.
-						   - A runtime instance only runs one application
+				     - Each java application therefore runs inside a concrete implementation of the JVM.
+				     - A runtime instance only runs one application
 	
 	
 There are 3 platforms used to develop java applications on different devices:
@@ -164,10 +161,10 @@ There are 3 platforms used to develop java applications on different devices:
 
 Java SE comes in 2 versions:
 	- Java Runtime Environment (JRE): - only runs Java programs, and is used to run Java applications
-									  - Comes with JVM and Java API (standard Java libraries) 
+	- Comes with JVM and Java API (standard Java libraries) 
 									  
 	- Java Development Kit (JDK): - used to run AND develop Java programs
-								  - Comes with JRE (JVM & Java API) and Devkelopment Tools (e.g. compiler)
+	- Comes with JRE (JVM & Java API) and Devkelopment Tools (e.g. compiler)
 
 IDE - integrated development environment
 
@@ -176,7 +173,7 @@ JDK has 2 JRE's: - public JRE, used when running web applications
 				 
 Java Program Structure:
 	Class	
-		Variable declarations	
-		Constructors
-		Methods
-		Nested Classes
+	Variable declarations	
+	Constructors
+	Methods
+	Nested Classes
