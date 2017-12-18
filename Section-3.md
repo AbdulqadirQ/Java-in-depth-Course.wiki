@@ -32,7 +32,7 @@ value of another type, there will be compilation errors (is called Static type c
 Dynamically type language - a language which doesn't check variable types 
 
 
-Signed two's complement: [link](https://www.cs.cornell.edu/~tomf/notes/cps104/twoscomp.html)
+Signed two's complement: [link to extra resource](https://www.cs.cornell.edu/~tomf/notes/cps104/twoscomp.html)
 
 	- is a way most computers represent integers, and how Java represents integers too 
 	- Postive numbers are represented using normal binary, e.g. 28 is represented by 00011100
