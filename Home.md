@@ -1,9 +1,7 @@
 # Java in-depth Course wiki!
 
-
-		
-		
--------------------------- SECTION 3 --------------------------------------
+[Section 2](https://github.com/AbdulqadirQ/Java-in-depth-Course/wiki/Section-2)
+[Section 2](https://github.com/AbdulqadirQ/Java-in-depth-Course/wiki/Section-3)
 
 
 
