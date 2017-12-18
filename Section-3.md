@@ -66,11 +66,32 @@ Floating-point Numbers:
 	  int or long can also be used as long as the decimal point is kept track of
 	 
 	
-Characters:
+char:
 
+	- char is a numeric primitive type  
 	- char is represented by 16-bit unsigned integer (can only have positve values)
 	- char c = 'A'; and char c = 65; would both have the same effect (since in Unicode, 65 -> A) 
 	 
 Boolean:
 
 	- bit-depth of boolean types is JVM specific (therefore differs between platforms)
+	
+
+Type Casting:
+
+	- Only numeric-to-numeric casting is possible (therefore for all primitive types except boolean)
+	- 2 types of casting:
+		- Implicit: smaller to larger (is referred to as widening conversion, since range of data type is being increased)
+					e.g. int x = 65;
+						 long y = x; 
+						 
+						 y is implicitly casted by the compiler to have a larger bit depth (64-bit instead of 32-bit)
+		- Explicit: Larger tp smaller (is referred to as narrowing conversion, since range of data type is being decreased)			 
+					e.g. long y = 42;
+						 int x = (int)y:
+						 
+
+Information loss in Explicit Casting:
+	- Out-of-range assignments, e.g. byte y = (byte) 123456; -> y is assigned the value 64, since that's the 
+	  largest value a byte can fit. The rest is discarded 
+	- Truncation: Floating-point to integer/char will always truncate. e.g. int y = (int) 0.9; -> y becomes 0.
