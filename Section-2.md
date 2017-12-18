@@ -1,4 +1,4 @@
-# Section 2 - WHAT IS JAVA
+# Section 2 - What is JAVA
 
 Java is:
 
