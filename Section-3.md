@@ -92,6 +92,7 @@ Type Casting:
 						 
 
 Information loss in Explicit Casting:
+
 	- Out-of-range assignments, e.g. byte y = (byte) 123456; -> y is assigned the value 64, since that's the 
 	  largest value a byte can fit. The rest is discarded 
 	- Truncation: Floating-point to integer/char will always truncate. e.g. int y = (int) 0.9; -> y becomes 0.
