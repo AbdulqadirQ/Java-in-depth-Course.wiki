@@ -108,10 +108,10 @@ How Java achieves platform independence without affecting execution speed:
 		e.g: 1) java program called Hello.java is run
 	             2) Hello.java is compiled using compiler (javac) into Hello.class which is in bytecode
 		     3) Hello.class is then fed into a platform-specific JVM to be interpreted for that platform
-				The JVM interpreting bytecode is much faster than interpreting source code since:
-					- it doesn't have to worry about syntax/rules/symantics
-					- bytecode is compact (which is also beneficial when transferring quickly across networks)
-					- bytecode is optimised
+			The JVM interpreting bytecode is much faster than interpreting source code since:
+				- it doesn't have to worry about syntax/rules/symantics
+				- bytecode is compact (which is also beneficial when transferring quickly across networks)
+				- bytecode is optimised
 		     4) Program is executed
 			 
 			 
