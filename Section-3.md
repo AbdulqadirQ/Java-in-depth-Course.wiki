@@ -96,3 +96,52 @@ Information loss in Explicit Casting:
 	- Out-of-range assignments, e.g. byte y = (byte) 123456; -> y is assigned the value 64, since that's the 
 	  largest value a byte can fit. The rest is discarded 
 	- Truncation: Floating-point to integer/char will always truncate. e.g. int y = (int) 0.9; -> y becomes 0.
+
+Object References:
+
+e.g: Student s = new Student();
+
+There are 3 parts to this statement:
+
+	- 'Student s': tells JVM to allocate space in memory for a reference variable
+	- 'new Student()': tells JVM to allocate space for a new Student object in memory
+	- '=': is the assignment operator, which assigns the memory address of Student object to variable 's'
+	
+	
+Data Structure - an organised collection of related data 
+
+Arrays:
+
+	- in Java, arrays are objects, and are stored on the Heap like other objects
+	- 3 ways to initialise an array:
+		- int[] arr = new int[7];
+		- int[] arr = new int[]{9,11,2,5,4,4,6};
+		- int[] arr = {9,11,2,5,4,4,6};
+	- Arrays use a linear layout, so all elements are stored next to each other. Accessing element 5 would take the
+	  exact same time as accessing element 1000 -> fast random access, O(1)
+	  However if we want to search the array for a particular element, it can be slow since we have to search every
+	  element of the array -> linear time, O(n) 
+	  Other data structures exists that allow faster search
+	 
+	- 2D arrays is just a 1D array object in the Heap, each cell of which points to another array in the Heap
+	  e.g: int[][] myArray = new int[4][2];
+		   
+          JVM creates a 1D array of size 4. Each cell of the 1D array then references a new 1D array of size 2.
+		   
+![2D array creation](https://i.imgur.com/Yd5MJh6.jpg)
+		   
+	- Initialise 2D array: int[][] myArray = new int[][]{{9,11},{2,5},{4,4},{6,13}};
+	- using .length() method on a 2D array would return the number of rows (since it gets the length of the 
+	  array which holds the other arrays)
+
+Array with Irregular Rows:
+
+	- Since a 2D array is just an array of arrays, we can specify a certain number of rows for each column
+	- e.g: int[][] myArray = new int[2][];
+		   myArray[0] = new int[5];
+		   myArray[1] = new int[2];
+		   
+		   // so column 1 of myArray contains an array of size 6
+		   // column 2 of myArray contains an array of size 3
+	- This allows for an array to not be mirrored (creates a non-symmmetrical, triangular array)
+	  ![2D irregular array](https://i.imgur.com/uQZNs88.jpg) 
