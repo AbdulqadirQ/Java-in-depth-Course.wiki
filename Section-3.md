@@ -144,4 +144,4 @@ Array with Irregular Rows:
 		   // so column 1 of myArray contains an array of size 6
 		   // column 2 of myArray contains an array of size 3
 	- This allows for an array to not be mirrored (creates a non-symmmetrical, triangular array)
-	  ![2D irregular array](https://i.imgur.com/uQZNs88.jpg) 
+![2D irregular array](https://i.imgur.com/uQZNs88.jpg) 
