@@ -145,3 +145,50 @@ Array with Irregular Rows:
 		   // column 2 of myArray contains an array of size 3
 	- This allows for an array to not be mirrored (creates a non-symmmetrical, triangular array)
 ![2D irregular array](https://i.imgur.com/uQZNs88.jpg) 
+
+Methods:
+
+	- define behaviour
+	- method 'parameters', when defining a method. method 'arguments' when invoking a method.
+	- a method can return a different type than defined in its definition, but only if the return value is 
+	  smaller. 
+	  
+	  e.g: int getId(){
+			   byte x = 5;
+			   return x
+		   }
+		   
+		   // this is valud since byte is smaller than int, therefore is compatible with the method's return type
+	
+	- static methods are class-level methods that don't have access to instance variables or methods. They can 
+	  only access static variables 
+	  
+	- when primitives are passed during method invokation, their value wouldn't change since only a copy of the 
+	  value has been created in the Stack for that method.
+	  when an object reference is passed during method invokation, its value can change since the stack only 
+	  copies a reference to the object within the heap, and does not duplicate the object itself. Even though 
+	  the variable is called something else within a method, it would still point to the same memory location 
+	  within the Heap as the reference during method invokation points to. 
+	  
+	  Java is therefore 'Pass by Value'
+	  
+
+Method Overloading:
+
+	- multiple versions of the same method name, in the same class, but with different parameters
+	- changing only the return type of a method when trying to overload would give a compiler error
+	- only making a method static to overload would also give a compiler error 
+	
+	- invoking overloaded methods with similar data types would result in the most specific being called.
+	  e.g. void methodTest(short s) and void methodTest(int i). 
+	       if byte b = 22; was used to invoke, i.e. methodTest(b);
+	       then method with parameter 'short' would be used instead of 'int', since that's the most specific
+		   
+Varags:
+
+	- e.g: foo(boolean flag, int...items)
+		   // this method can take zero to infinite number of int arguments 
+	- varargs parameter must be the last parameter defined within the method
+	- printf method within java library uses varargs to allow multiple strings to be formatted
+	- An array can be passed as an argument when invoking a method that has a varargs parameter, since the parameter
+	  is just an array
