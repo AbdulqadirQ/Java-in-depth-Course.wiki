@@ -4,5 +4,6 @@
 
 [Section 3](https://github.com/AbdulqadirQ/Java-in-depth-Course/wiki/Section-3)
 
+[Section 4](https://github.com/AbdulqadirQ/Java-in-depth-Course/wiki/Section-4)
 
 
