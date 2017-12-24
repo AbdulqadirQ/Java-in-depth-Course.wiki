@@ -1,20 +1,22 @@
 # Operators and Control-flow Statements
 
-Ternary operator: e.g. (x > 3) ? x : 0
-							if x is greater than 3, return x, else return 0
+Ternary operator: 
+
+e.g. (x > 3) ? x : 0
+if x is greater than 3, return x, else return 0
 							
-				  e.g2. greeting = "Hello " + (user.isMale()? "Mr." : "Ms.") + user.name();
+e.g2. greeting = "Hello " + (user.isMale()? "Mr." : "Ms.") + user.name();
 				  
-data types can be promoted to larger data types during operations. E.g. int x = long y * int z 
-																		      x would be promoted into a long 
-Comparing 2 objects using '==' or '!=' would be comparing the memory location of the objects, and not the
-	value of the objects themselves. Instead we usually compare objects to 'null' to check if a reference 
-	exists, e.g:
-		boolean foo(Student s){
-			if(s == null){
-				return false;
-			}
-		}
+data types can be promoted to larger data types during operations. E.g. int x = long y * int z 																		      
+                                                                   x would be promoted into a long 
+
+Comparing 2 objects using '==' or '!=' would be comparing the memory location of the objects, and not the value of the objects themselves. Instead we usually compare objects to 'null' to check if a reference exists, e.g:
+		
+    boolean foo(Student s){		
+        if(s == null){
+	    return false;
+        }
+    }
 	
 && operator: if left operand is false, the entire statement is false (without even checking right operand)
   || operator: if left operand is true, the entire statement is true (without even checking right operand)
