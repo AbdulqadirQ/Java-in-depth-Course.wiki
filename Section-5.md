@@ -22,7 +22,7 @@ Packages:
 	  e.g. import java.util.Date
 	       import java.sql.Date
 		   
-		   Date date = new Date();  --> it's not clear which package Date is being used from 
+	       Date date = new Date();  --> it's not clear which package Date is being used from 
 	- java.util* -> imports all classes from util directory, and no lower directory. To import classes from 
 	  java.util.concurrent, it would have to be specified explicity 
 	- packages should be named using lowercase alphanets, rarely use digits, generally less than 8 characters
