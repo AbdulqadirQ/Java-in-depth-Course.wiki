@@ -59,17 +59,16 @@ Strings:
 	  
 String Class:
 
-	- Allows to perform compare, search, examine individual characters, extract substrings, case translation, 
-	  replace, split 
+	- Allows to perform compare, search, examine individual characters, extract substrings, case translation, replace, split 
 	- compareTo: - returns 0 if both strings are identical
-			     - returns an integer value after comparing unicode characters between both strings. Returns a +ve
+		     - returns an integer value after comparing unicode characters between both strings. Returns a +ve
 				   integer if the the String object follows the argument String (e.g. if String object is in capitals)
 				   returns -ve integer if String object lexicographically precedes argument String
 	- valueOf: returns a String represenation of the argument, e.g: String.valueOf(1.3), returns "1.3" as a String object
 	           (N.B. this is a static method, so can be called directly)
 			   
 	- 3rd party String tools: Apache Commons Lang ~ StringUtils
-							  Guava's String Utility Classes
+				  Guava's String Utility Classes
 							  
 String Pool: 
 
@@ -93,8 +92,8 @@ String Pool:
 	- String pool therefore saves memory by only having one object for each reference that requires the same value
 	
 	- There is only one copy of the String pool within the Heap, and is also called String table
-	- *intern*: a string pool element
-	- *String interning*: process of building string pool
+	- **intern**: a string pool element
+	- **String interning**: process of building string pool
 	
 String Interning by JVM:
 	
