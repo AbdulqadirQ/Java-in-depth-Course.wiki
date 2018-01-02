@@ -100,10 +100,10 @@ String Interning by JVM:
 	1) Create new String object with given literal (e.g. String str = new String ("Hello World");)
 	   (this creates 2 String objects as mentioned above; one inside the string pool, and one outside)
 	2) Invoke intern() method:
-`	   if (String in string pool)`
-		`return existing reference`
-	   `else`
-		`add to string pool and return reference`
+	   if (String in string pool)
+		return existing reference
+	   else
+		add to string pool and return reference
 	
 		The string variable on the stack therefore points directly to the Stirng object in string pool. The String 
 		object created in the Heap is abandoned and would be garbage collected later
