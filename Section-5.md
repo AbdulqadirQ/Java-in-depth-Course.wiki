@@ -45,7 +45,7 @@ Strings:
 	  
 	- Strings can be directly assigned literals. This is also true of wrapper classes  
 	  e.g: String s = "hello";
-		   Integer i = 42;
+	       Integer i = 42;
 	
 	- All Strings created using String literals are stored in a special area of memory called 'String pool'. String 
 	  pool saves memory by re-using String literals when needing a duplicate, instead of creating another one.
@@ -100,10 +100,10 @@ String Interning by JVM:
 	1) Create new String object with given literal (e.g. String str = new String ("Hello World");)
 	   (this creates 2 String objects as mentioned above; one inside the string pool, and one outside)
 	2) Invoke intern() method:
-	   if (String in string pool)
-			return existing reference
-		else
-			add to string pool and return reference
+`	   if (String in string pool)`
+		`return existing reference`
+	   `else`
+		`add to string pool and return reference`
 	
 		The string variable on the stack therefore points directly to the Stirng object in string pool. The String 
 		object created in the Heap is abandoned and would be garbage collected later
