@@ -163,12 +163,12 @@ Methods:
 	- static methods are class-level methods that don't have access to instance variables or methods. They can 
 	  only access static variables 
 	  
-	- when primitives are passed during method invokation, their value wouldn't change since only a copy of the 
+	- when primitives are passed during method invocation, their value wouldn't change since only a copy of the 
 	  value has been created in the Stack for that method.
-	  when an object reference is passed during method invokation, its value can change since the stack only 
+	  when an object reference is passed during method invocation, its value can change since the stack only 
 	  copies a reference to the object within the heap, and does not duplicate the object itself. Even though 
 	  the variable is called something else within a method, it would still point to the same memory location 
-	  within the Heap as the reference during method invokation points to. 
+	  within the Heap as the reference during method invocation points to. 
 	  
 	  Java is therefore 'Pass by Value'
 	  
